@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body, html, #root, .App {
+  height: 100%;
+  width: 100%;
+}
+
+.App {
+  min-height: 100vh;
+  background: #f7f7f7;
+  color: #1a1a1a;
+}
+
